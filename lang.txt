@@ -1,0 +1,8 @@
+pybabel extract . -o locales/lang.pot
+pybabel init -i locales/lang.pot -d locales -D lang -l uz
+pybabel compile -d locales -D lang
+
+————————————————————
+pybabel extract . -o locales/lang.pot
+pybabel update -d locales -D lang -i locales/lang.pot
+pybabel compile -d locales -D lang
